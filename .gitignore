@@ -1,0 +1,6 @@
+# User specific configuration
+config.ini
+
+# Test scripts
+test_run.ps1
+check_running.ps1
